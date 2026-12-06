@@ -7,8 +7,8 @@
     "interstitialEveryClicks": 5
   },
   "update": {
-    "versionCode": 4,
-    "versionName": "1.0.3",
+    "versionCode": 3,
+    "versionName": "1.0.2",
     "url": "https://mediafire.com",
     "notes": "New Vehicles, Maps & Codes Updated. Please update your app!",
     "force": false
