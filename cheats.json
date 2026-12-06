@@ -1,0 +1,26 @@
+{
+  "PS5": [
+    {
+      "title": "Spawn Super Car",
+      "desc": "Spawns a high-speed sports car in front of you.",
+      "code": "R1, CIRCLE, R2, RIGHT, L1, L2, X, X, SQUARE, R1",
+      "isNew": true
+    }
+  ],
+  "Xbox": [
+    {
+      "title": "Spawn Super Car",
+      "desc": "Spawns a high-speed sports car in front of you.",
+      "code": "RB, B, RT, RIGHT, LB, LT, A, A, X, RB",
+      "isNew": true
+    }
+  ],
+  "PC": [
+    {
+      "title": "Max Health & Armor",
+      "desc": "Restores full health and body armor instantly.",
+      "code": "TURTLE",
+      "isNew": true
+    }
+  ]
+}
