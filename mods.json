@@ -1,1 +1,19 @@
-
+{
+  "mods": [
+    {
+      "id": "mod_001",
+      "name": "Example Mod",
+      "version": "1.0",
+      "description": "Mod description",
+      "gameVersion": "GTA VI",
+      "features": ["Feature one", "Feature two"],
+      "requirements": ["Required dependency"],
+      "installationSteps": [
+        "Installation step one",
+        "Installation step two"
+      ],
+      "downloadUrl": "",
+      "isNew": true
+    }
+  ]
+}
