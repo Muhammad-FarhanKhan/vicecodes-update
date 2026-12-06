@@ -1,1 +1,32 @@
-
+{
+  "Randy": [
+    {
+      "name": "New Super Car Example",
+      "category": "Randy's Wish List",
+      "price": "$25,000",
+      "area": "Vice City > Ocean Beach",
+      "desc": "Parked outside the Ocean View hotel.",
+      "isNew": true
+    }
+  ],
+  "Moses": [
+    {
+      "name": "New Moses Car Example",
+      "category": "Moses Drop-Off",
+      "price": "$5,500",
+      "area": "Port Gellhorn",
+      "desc": "Found near the industrial docks.",
+      "isNew": true
+    }
+  ],
+  "Standout": [
+    {
+      "name": "New Standout Car Example",
+      "category": "Rare Spawn",
+      "price": "$18,000",
+      "area": "Starfish Island",
+      "desc": "Spawns inside the mansion driveway at night.",
+      "isNew": true
+    }
+  ]
+}
