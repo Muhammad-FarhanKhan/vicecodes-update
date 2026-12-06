@@ -1,1 +1,13 @@
-
+{
+  "trainers": [
+    {
+      "id": "trainer_001",
+      "name": "Example Trainer",
+      "version": "1.0.0",
+      "description": "Trainer description",
+      "fileSize": "25 MB",
+      "downloadUrl": "",
+      "isNew": true
+    }
+  ]
+}
