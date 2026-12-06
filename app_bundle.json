@@ -1,1 +1,256 @@
-
+{
+  "ads": {
+    "adsEnabled": true,
+    "gameId": "800491002",
+    "bannerPlacement": "BP_Banner_Android",
+    "interstitialPlacement": "Interstitial_Android",
+    "interstitialEveryClicks": 5
+  },
+  "update": {
+    "versionCode": 4,
+    "versionName": "1.0.3",
+    "url": "https://mediafire.com",
+    "notes": "New Vehicles, Maps & Codes Updated. Please update your app!",
+    "force": false
+  },
+  "vehicles": {
+    "Randy": [
+      {
+        "name": "New Super Car Example",
+        "category": "Randy's Wish List",
+        "price": "$25,000",
+        "area": "Vice City > Ocean Beach",
+        "desc": "Parked outside the Ocean View hotel.",
+        "isNew": true
+      }
+    ],
+    "Moses": [
+      {
+        "name": "New Moses Car Example",
+        "category": "Moses Drop-Off",
+        "price": "$5,500",
+        "area": "Port Gellhorn",
+        "desc": "Found near the industrial docks.",
+        "isNew": true
+      }
+    ],
+    "Standout": [
+      {
+        "name": "New Standout Car Example",
+        "category": "Rare Spawn",
+        "price": "$18,000",
+        "area": "Starfish Island",
+        "desc": "Spawns inside the mansion driveway at night.",
+        "isNew": true
+      }
+    ]
+  },
+  "trainers": [
+    {
+      "id": "trainer_001",
+      "name": "Example Trainer",
+      "version": "1.0.0",
+      "description": "Trainer description",
+      "fileSize": "25 MB",
+      "downloadUrl": "",
+      "isNew": true
+    }
+  ],
+  "mods": [
+    {
+      "id": "mod_001",
+      "name": "Example Mod",
+      "version": "1.0",
+      "description": "Mod description",
+      "gameVersion": "GTA VI",
+      "features": [
+        "Feature one",
+        "Feature two"
+      ],
+      "requirements": [
+        "Required dependency"
+      ],
+      "installationSteps": [
+        "Installation step one",
+        "Installation step two"
+      ],
+      "downloadUrl": "",
+      "isNew": true
+    }
+  ],
+  "cheats": {
+    "PS5": [
+      {
+        "title": "$250,000",
+        "desc": "Instantly gives you $250,000. (Hold L1 + R1 on phone home screen)",
+        "code": "UP, RIGHT, DOWN, LEFT, UP, LEFT, DOWN, RIGHT",
+        "isNew": false
+      },
+      {
+        "title": "Max Ammo",
+        "desc": "Fills ammo to maximum. (Hold L1 + R1 on phone home screen)",
+        "code": "DOWN, UP, RIGHT, DOWN, LEFT, LEFT, UP, UP, DOWN, LEFT",
+        "isNew": false
+      },
+      {
+        "title": "Infinite Ammo",
+        "desc": "Ammo never runs out. (Hold L1 + R1 on phone home screen)",
+        "code": "DOWN, UP, RIGHT, DOWN, LEFT, LEFT, UP, DOWN, DOWN, DOWN",
+        "isNew": false
+      },
+      {
+        "title": "All Explosive Weapons",
+        "desc": "Adds all explosive weapons to your loadout with full ammo. (Hold L1 + R1 on phone home screen)",
+        "code": "RIGHT, UP, LEFT, UP, RIGHT, UP, LEFT, UP, LEFT",
+        "isNew": false
+      },
+      {
+        "title": "Exploding Bottles",
+        "desc": "All bottles explode when damaged. (Hold L1 + R1 on phone home screen)",
+        "code": "DOWN, UP, RIGHT, DOWN, LEFT, RIGHT, UP, RIGHT, DOWN, LEFT",
+        "isNew": false
+      },
+      {
+        "title": "Explosive Shotgun",
+        "desc": "Adds a Mason & Keen Shortstraw to your loadout that fires explosive shells. (Hold L1 + R1 on phone home screen)",
+        "code": "DOWN, UP, RIGHT, DOWN, LEFT, DOWN, UP, RIGHT, DOWN, LEFT",
+        "isNew": false
+      },
+      {
+        "title": "Hauners H-AT",
+        "desc": "Adds a Hauners H-AT to your loadout. (Hold L1 + R1 on phone home screen)",
+        "code": "RIGHT, UP, LEFT, UP, RIGHT, UP, LEFT, UP, UP",
+        "isNew": false
+      },
+      {
+        "title": "Attack Force",
+        "desc": "Bullets and melee attacks launch targets on impact. (Hold L1 + R1 on phone home screen)",
+        "code": "DOWN, UP, LEFT, LEFT, RIGHT, DOWN, DOWN, UP, DOWN",
+        "isNew": false
+      },
+      {
+        "title": "Exploding Sports Balls",
+        "desc": "Sports balls explode on impact. (Hold L1 + R1 on phone home screen)",
+        "code": "DOWN, UP, LEFT, LEFT, RIGHT, DOWN, DOWN, UP, RIGHT",
+        "isNew": false
+      },
+      {
+        "title": "Vehicle Force",
+        "desc": "Vehicle collisions launch targets. (Hold L1 + R1 on phone home screen)",
+        "code": "DOWN, UP, LEFT, LEFT, RIGHT, DOWN, LEFT, UP, DOWN",
+        "isNew": false
+      },
+      {
+        "title": "Drunk",
+        "desc": "Instantly makes you and your partner drunk. (Hold L1 + R1 on phone home screen)",
+        "code": "UP, LEFT, RIGHT, UP, UP, LEFT, RIGHT, UP, LEFT, RIGHT",
+        "isNew": false
+      },
+      {
+        "title": "Raise Heat Level",
+        "desc": "Raises your level of heat across the map. (Hold L1 + R1 on phone home screen)",
+        "code": "LEFT, DOWN, RIGHT, DOWN, UP, DOWN, UP",
+        "isNew": false
+      },
+      {
+        "title": "Unlimited Focus",
+        "desc": "Focus never runs out. (Hold L1 + R1 on phone home screen)",
+        "code": "DOWN, UP, UP, DOWN, UP, DOWN, UP, DOWN, UP, RIGHT",
+        "isNew": false
+      },
+      {
+        "title": "Body Armor",
+        "desc": "Adds body armor to your loadout. (Hold L1 + R1 on phone home screen)",
+        "code": "DOWN, UP, LEFT, UP, UP, UP, UP, UP, DOWN, DOWN",
+        "isNew": false
+      }
+    ],
+    "Xbox": [
+      {
+        "title": "$250,000",
+        "desc": "Instantly gives you $250,000. (Hold LB + RB on phone home screen)",
+        "code": "UP, RIGHT, DOWN, LEFT, UP, LEFT, DOWN, RIGHT",
+        "isNew": false
+      },
+      {
+        "title": "Max Ammo",
+        "desc": "Fills ammo to maximum. (Hold LB + RB on phone home screen)",
+        "code": "DOWN, UP, RIGHT, DOWN, LEFT, LEFT, UP, UP, DOWN, LEFT",
+        "isNew": false
+      },
+      {
+        "title": "Infinite Ammo",
+        "desc": "Ammo never runs out. (Hold LB + RB on phone home screen)",
+        "code": "DOWN, UP, RIGHT, DOWN, LEFT, LEFT, UP, DOWN, DOWN, DOWN",
+        "isNew": false
+      },
+      {
+        "title": "All Explosive Weapons",
+        "desc": "Adds all explosive weapons to your loadout with full ammo. (Hold LB + RB on phone home screen)",
+        "code": "RIGHT, UP, LEFT, UP, RIGHT, UP, LEFT, UP, LEFT",
+        "isNew": false
+      },
+      {
+        "title": "Exploding Bottles",
+        "desc": "All bottles explode when damaged. (Hold LB + RB on phone home screen)",
+        "code": "DOWN, UP, RIGHT, DOWN, LEFT, RIGHT, UP, RIGHT, DOWN, LEFT",
+        "isNew": false
+      },
+      {
+        "title": "Explosive Shotgun",
+        "desc": "Adds a Mason & Keen Shortstraw to your loadout that fires explosive shells. (Hold LB + RB on phone home screen)",
+        "code": "DOWN, UP, RIGHT, DOWN, LEFT, DOWN, UP, RIGHT, DOWN, LEFT",
+        "isNew": false
+      },
+      {
+        "title": "Hauners H-AT",
+        "desc": "Adds a Hauners H-AT to your loadout. (Hold LB + RB on phone home screen)",
+        "code": "RIGHT, UP, LEFT, UP, RIGHT, UP, LEFT, UP, UP",
+        "isNew": false
+      },
+      {
+        "title": "Attack Force",
+        "desc": "Bullets and melee attacks launch targets on impact. (Hold LB + RB on phone home screen)",
+        "code": "DOWN, UP, LEFT, LEFT, RIGHT, DOWN, DOWN, UP, DOWN",
+        "isNew": false
+      },
+      {
+        "title": "Exploding Sports Balls",
+        "desc": "Sports balls explode on impact. (Hold LB + RB on phone home screen)",
+        "code": "DOWN, UP, LEFT, LEFT, RIGHT, DOWN, DOWN, UP, RIGHT",
+        "isNew": false
+      },
+      {
+        "title": "Vehicle Force",
+        "desc": "Vehicle collisions launch targets. (Hold LB + RB on phone home screen)",
+        "code": "DOWN, UP, LEFT, LEFT, RIGHT, DOWN, LEFT, UP, DOWN",
+        "isNew": false
+      },
+      {
+        "title": "Drunk",
+        "desc": "Instantly makes you and your partner drunk. (Hold LB + RB on phone home screen)",
+        "code": "UP, LEFT, RIGHT, UP, UP, LEFT, RIGHT, UP, LEFT, RIGHT",
+        "isNew": false
+      },
+      {
+        "title": "Raise Heat Level",
+        "desc": "Raises your level of heat across the map. (Hold LB + RB on phone home screen)",
+        "code": "LEFT, DOWN, RIGHT, DOWN, UP, DOWN, UP",
+        "isNew": false
+      },
+      {
+        "title": "Unlimited Focus",
+        "desc": "Focus never runs out. (Hold LB + RB on phone home screen)",
+        "code": "DOWN, UP, UP, DOWN, UP, DOWN, UP, DOWN, UP, RIGHT",
+        "isNew": false
+      },
+      {
+        "title": "Body Armor",
+        "desc": "Adds body armor to your loadout. (Hold LB + RB on phone home screen)",
+        "code": "DOWN, UP, LEFT, UP, UP, UP, UP, UP, DOWN, DOWN",
+        "isNew": false
+      }
+    ],
+    "PC": []
+  }
+}
