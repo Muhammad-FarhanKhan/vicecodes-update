@@ -1,1 +1,7 @@
-
+{
+  "adsEnabled": true,
+  "gameId": "800491002",
+  "bannerPlacement": "BP_Banner_Android",
+  "interstitialPlacement": "Interstitial_Android",
+  "interstitialEveryClicks": 2
+}
